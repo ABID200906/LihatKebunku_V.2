@@ -1,0 +1,6 @@
+{
+  "name": "LihatKebunku",
+  "description": "Smart IoT aquaponics and garden monitoring platform with automated controls and AI companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
